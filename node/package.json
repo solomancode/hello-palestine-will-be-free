@@ -1,0 +1,8 @@
+{
+  "name": "hello",
+  "bin": "./hello.js",
+  "pkg": {
+    "targets": ["node18-linux-x64"],
+    "outputPath": "dist"
+  }
+}
